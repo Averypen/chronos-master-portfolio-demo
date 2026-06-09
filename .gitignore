@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+
+runs/
+data/
+cache/
+logs/
+runtime/
+*.parquet
+*.db
+*.sqlite
+
+# Build metadata
+*.egg-info/
+src/*.egg-info/
+
+# Local patch backups
+.local_backups/
